@@ -1,0 +1,154 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+/* TOPO */
+header{
+    background:white;
+    border-top:5px solid red;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+.topo{
+    width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#333;
+    margin-left:20px;
+    font-weight:bold;
+}
+
+/* BOTÃO ADMIN */
+.admin-btn{
+    margin-left:20px;
+    background:black;
+}
+
+/* BANNER */
+.banner{
+    height:500px;
+    background:
+    linear-gradient(rgba(0,0,0,.5),
+    rgba(0,0,0,.5)),
+    url("https://images.unsplash.com/photo-1492144534655-ae79c964c9d7");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.banner-texto{
+    color:white;
+    text-align:center;
+}
+
+.banner-texto h2{
+    font-size:50px;
+}
+
+/* FORM */
+.anunciar{
+    padding:50px;
+    text-align:center;
+}
+
+.formulario{
+    width:500px;
+    margin:auto;
+}
+
+.formulario input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+}
+
+/* CARDS */
+.carros{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:30px;
+    padding:40px;
+}
+
+.card{
+    width:300px;
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 0 15px rgba(0,0,0,.15);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:15px;
+}
+
+.card p{
+    padding:0 15px 10px;
+}
+
+.preco{
+    color:red;
+    font-size:22px;
+    font-weight:bold;
+}
+
+/* BOTÕES */
+button{
+    background:red;
+    color:white;
+    border:none;
+    padding:12px;
+    cursor:pointer;
+    margin:10px;
+}
+
+button:hover{
+    background:#c00000;
+}
+
+.excluir{
+    background:#444;
+}
+
+.excluir:hover{
+    background:#222;
+}
+
+.status{
+    font-weight:bold;
+    margin:10px 15px;
+}
+
+.disponivel{ color:green; }
+.vendido{ color:red; }
+
+/* RODAPÉ */
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:40px;
+}

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jetta Motors</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="topo">
+            <h1>JETTA MOTORS</h1>
+
+            <nav>
+                <a href="#veiculos">Veículos</a>
+                <a href="#anunciar">Anunciar Veículo</a>
+                <a href="#contato">Contato</a>
+                <button onclick="loginAdmin()" class="admin-btn">Admin</button>
+            </nav>
+        </div>
+    </header>
+
+    <section class="banner">
+        <div class="banner-texto">
+            <h2>ENCONTRE SEU PRÓXIMO CARRO</h2>
+            <p>Compre ou anuncie seu veículo com facilidade.</p>
+        </div>
+    </section>
+
+    <!-- FORMULÁRIO -->
+    <section id="anunciar" class="anunciar">
+        <h2>Anunciar Veículo</h2>
+
+        <div class="formulario">
+
+            <input type="text" id="nome" placeholder="Nome do veículo">
+            <input type="number" id="ano" placeholder="Ano">
+            <input type="text" id="valor" placeholder="Valor">
+            <input type="text" id="whatsapp" placeholder="WhatsApp (somente números)">
+
+            <!-- UPLOAD DE IMAGEM -->
+            <input type="file" id="imagem" accept="image/*">
+
+            <button onclick="adicionarCarro()">Anunciar</button>
+        </div>
+    </section>
+
+    <!-- VEÍCULOS -->
+    <section id="veiculos">
+        <h2 class="titulo">Veículos Disponíveis</h2>
+
+        <div id="listaCarros" class="carros">
+            <!-- cards -->
+        </div>
+    </section>
+
+    <footer id="contato">
+        <h2>Contato</h2>
+        <p>📱 (49) 99813-2481</p>
+        <p>📧 contato@jettamotors.com</p>
+        <p>© 2026 Jetta Motors</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
